@@ -1,0 +1,14 @@
+{
+  "shallow_plain_cnn": {
+    "correct_examples": 16,
+    "misclassified_examples": 16
+  },
+  "deep_plain_cnn": {
+    "correct_examples": 16,
+    "misclassified_examples": 16
+  },
+  "residual_cnn": {
+    "correct_examples": 16,
+    "misclassified_examples": 16
+  }
+}

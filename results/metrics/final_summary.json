@@ -1,0 +1,8 @@
+{
+  "best_model": "ResNet-style CNN",
+  "best_final_test_accuracy": 0.8788,
+  "deep_plain_minus_shallow_test_accuracy": 0.023600000000000065,
+  "residual_minus_deep_plain_test_accuracy": 0.023399999999999976,
+  "residual_minus_deep_plain_validation_accuracy": 0.01660000000000006,
+  "streamlit_command": "streamlit run streamlit_app/app.py"
+}

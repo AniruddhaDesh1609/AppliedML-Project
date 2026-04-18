@@ -1,0 +1,25 @@
+{
+  "experiment_version": "graduate_upgrade_v1",
+  "official_train_size": 50000,
+  "validation_size": 5000,
+  "train_size": 45000,
+  "test_size": 10000,
+  "num_classes": 10,
+  "class_names": [
+    "airplane",
+    "automobile",
+    "bird",
+    "cat",
+    "deer",
+    "dog",
+    "frog",
+    "horse",
+    "ship",
+    "truck"
+  ],
+  "image_shape": [
+    3,
+    32,
+    32
+  ]
+}

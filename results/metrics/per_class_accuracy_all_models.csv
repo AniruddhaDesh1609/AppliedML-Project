@@ -1,0 +1,31 @@
+model,class,correct,total,accuracy
+Shallow Plain CNN,airplane,854,1000,0.854
+Shallow Plain CNN,automobile,941,1000,0.941
+Shallow Plain CNN,bird,739,1000,0.739
+Shallow Plain CNN,cat,631,1000,0.631
+Shallow Plain CNN,deer,805,1000,0.805
+Shallow Plain CNN,dog,763,1000,0.763
+Shallow Plain CNN,frog,901,1000,0.901
+Shallow Plain CNN,horse,863,1000,0.863
+Shallow Plain CNN,ship,915,1000,0.915
+Shallow Plain CNN,truck,906,1000,0.906
+Deep Plain CNN,airplane,886,1000,0.886
+Deep Plain CNN,automobile,951,1000,0.951
+Deep Plain CNN,bird,777,1000,0.777
+Deep Plain CNN,cat,696,1000,0.696
+Deep Plain CNN,deer,836,1000,0.836
+Deep Plain CNN,dog,780,1000,0.78
+Deep Plain CNN,frog,879,1000,0.879
+Deep Plain CNN,horse,902,1000,0.902
+Deep Plain CNN,ship,941,1000,0.941
+Deep Plain CNN,truck,906,1000,0.906
+ResNet-style CNN,airplane,900,1000,0.9
+ResNet-style CNN,automobile,954,1000,0.954
+ResNet-style CNN,bird,839,1000,0.839
+ResNet-style CNN,cat,720,1000,0.72
+ResNet-style CNN,deer,875,1000,0.875
+ResNet-style CNN,dog,807,1000,0.807
+ResNet-style CNN,frog,909,1000,0.909
+ResNet-style CNN,horse,920,1000,0.92
+ResNet-style CNN,ship,931,1000,0.931
+ResNet-style CNN,truck,933,1000,0.933

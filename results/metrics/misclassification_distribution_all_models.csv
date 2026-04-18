@@ -1,0 +1,31 @@
+model,class,misclassified,total,misclassification_rate
+Shallow Plain CNN,airplane,146,1000,0.146
+Shallow Plain CNN,automobile,59,1000,0.059
+Shallow Plain CNN,bird,261,1000,0.261
+Shallow Plain CNN,cat,369,1000,0.369
+Shallow Plain CNN,deer,195,1000,0.195
+Shallow Plain CNN,dog,237,1000,0.237
+Shallow Plain CNN,frog,99,1000,0.099
+Shallow Plain CNN,horse,137,1000,0.137
+Shallow Plain CNN,ship,85,1000,0.085
+Shallow Plain CNN,truck,94,1000,0.094
+Deep Plain CNN,airplane,114,1000,0.114
+Deep Plain CNN,automobile,49,1000,0.049
+Deep Plain CNN,bird,223,1000,0.223
+Deep Plain CNN,cat,304,1000,0.304
+Deep Plain CNN,deer,164,1000,0.164
+Deep Plain CNN,dog,220,1000,0.22
+Deep Plain CNN,frog,121,1000,0.121
+Deep Plain CNN,horse,98,1000,0.098
+Deep Plain CNN,ship,59,1000,0.059
+Deep Plain CNN,truck,94,1000,0.094
+ResNet-style CNN,airplane,100,1000,0.1
+ResNet-style CNN,automobile,46,1000,0.046
+ResNet-style CNN,bird,161,1000,0.161
+ResNet-style CNN,cat,280,1000,0.28
+ResNet-style CNN,deer,125,1000,0.125
+ResNet-style CNN,dog,193,1000,0.193
+ResNet-style CNN,frog,91,1000,0.091
+ResNet-style CNN,horse,80,1000,0.08
+ResNet-style CNN,ship,69,1000,0.069
+ResNet-style CNN,truck,67,1000,0.067

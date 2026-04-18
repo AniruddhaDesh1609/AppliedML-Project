@@ -1,0 +1,62 @@
+[
+  {
+    "class": "airplane",
+    "misclassified": 114,
+    "total": 1000,
+    "misclassification_rate": 0.114
+  },
+  {
+    "class": "automobile",
+    "misclassified": 49,
+    "total": 1000,
+    "misclassification_rate": 0.049
+  },
+  {
+    "class": "bird",
+    "misclassified": 223,
+    "total": 1000,
+    "misclassification_rate": 0.223
+  },
+  {
+    "class": "cat",
+    "misclassified": 304,
+    "total": 1000,
+    "misclassification_rate": 0.304
+  },
+  {
+    "class": "deer",
+    "misclassified": 164,
+    "total": 1000,
+    "misclassification_rate": 0.164
+  },
+  {
+    "class": "dog",
+    "misclassified": 220,
+    "total": 1000,
+    "misclassification_rate": 0.22
+  },
+  {
+    "class": "frog",
+    "misclassified": 121,
+    "total": 1000,
+    "misclassification_rate": 0.121
+  },
+  {
+    "class": "horse",
+    "misclassified": 98,
+    "total": 1000,
+    "misclassification_rate": 0.098
+  },
+  {
+    "class": "ship",
+    "misclassified": 59,
+    "total": 1000,
+    "misclassification_rate": 0.059
+  },
+  {
+    "class": "truck",
+    "misclassified": 94,
+    "total": 1000,
+    "misclassification_rate": 0.094
+  }
+]

@@ -1,0 +1,114 @@
+{
+  "experiment_version": "graduate_upgrade_v1",
+  "models": [
+    {
+      "key": "shallow_plain_cnn",
+      "display_name": "Shallow Plain CNN",
+      "model_type": "shallow_plain_cnn",
+      "model_kwargs": {
+        "num_classes": 10
+      },
+      "checkpoint_path": "saved_models/shallow_plain_cnn_best.pt",
+      "history_json": "results/metrics/shallow_plain_cnn_history.json",
+      "classification_report_json": "results/metrics/classification_report_shallow_plain_cnn.json",
+      "confusion_matrix_csv": "results/metrics/confusion_matrix_shallow_plain_cnn.csv",
+      "confusion_matrix_plot": "results/plots/confusion_matrix_shallow_plain_cnn.png",
+      "correct_predictions_plot": "results/plots/correct_predictions_shallow_plain_cnn.png",
+      "misclassified_plot": "results/plots/misclassified_shallow_plain_cnn.png"
+    },
+    {
+      "key": "deep_plain_cnn",
+      "display_name": "Deep Plain CNN",
+      "model_type": "deep_plain_cnn",
+      "model_kwargs": {
+        "num_classes": 10,
+        "blocks_per_stage": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "widths": [
+          64,
+          128,
+          256,
+          256
+        ]
+      },
+      "checkpoint_path": "saved_models/deep_plain_cnn_best.pt",
+      "history_json": "results/metrics/deep_plain_cnn_history.json",
+      "classification_report_json": "results/metrics/classification_report_deep_plain_cnn.json",
+      "confusion_matrix_csv": "results/metrics/confusion_matrix_deep_plain_cnn.csv",
+      "confusion_matrix_plot": "results/plots/confusion_matrix_deep_plain_cnn.png",
+      "correct_predictions_plot": "results/plots/correct_predictions_deep_plain_cnn.png",
+      "misclassified_plot": "results/plots/misclassified_deep_plain_cnn.png"
+    },
+    {
+      "key": "residual_cnn",
+      "display_name": "ResNet-style CNN",
+      "model_type": "resnet_style",
+      "model_kwargs": {
+        "num_classes": 10,
+        "blocks_per_stage": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "widths": [
+          64,
+          128,
+          256,
+          256
+        ]
+      },
+      "checkpoint_path": "saved_models/residual_cnn_best.pt",
+      "history_json": "results/metrics/residual_cnn_history.json",
+      "classification_report_json": "results/metrics/classification_report_residual_cnn.json",
+      "confusion_matrix_csv": "results/metrics/confusion_matrix_residual_cnn.csv",
+      "confusion_matrix_plot": "results/plots/confusion_matrix_residual_cnn.png",
+      "correct_predictions_plot": "results/plots/correct_predictions_residual_cnn.png",
+      "misclassified_plot": "results/plots/misclassified_residual_cnn.png"
+    }
+  ],
+  "plot_groups": {
+    "training_curves": [
+      "training_loss_curves.png",
+      "validation_loss_curves.png",
+      "training_accuracy_curves.png",
+      "validation_accuracy_curves.png",
+      "gradient_norm_mean_curves.png",
+      "gradient_norm_first_curves.png",
+      "gradient_norm_last_curves.png"
+    ],
+    "comparison_plots": [
+      "final_validation_accuracy_comparison.png",
+      "best_validation_accuracy_comparison.png",
+      "final_validation_loss_comparison.png",
+      "final_test_accuracy_comparison.png",
+      "final_test_loss_comparison.png",
+      "training_time_comparison.png",
+      "parameter_count_comparison.png",
+      "validation_summary_heatmap.png"
+    ],
+    "evaluation_plots": [
+      "per_class_accuracy_comparison.png",
+      "misclassification_distribution_comparison.png",
+      "confidence_distribution.png",
+      "residual_block_diagram.png",
+      "class_distribution.png",
+      "sample_images_by_class.png",
+      "augmentation_examples.png"
+    ]
+  },
+  "metric_files": {
+    "model_comparison_csv": "results/metrics/model_comparison.csv",
+    "model_design_csv": "results/metrics/model_design.csv",
+    "dataset_summary_json": "results/metrics/dataset_summary.json",
+    "training_config_json": "results/metrics/training_config.json",
+    "project_narrative_json": "results/metrics/project_narrative.json",
+    "interpretation_md": "results/metrics/interpretation.md",
+    "per_class_accuracy_all_models_csv": "results/metrics/per_class_accuracy_all_models.csv",
+    "misclassification_distribution_all_models_csv": "results/metrics/misclassification_distribution_all_models.csv"
+  }
+}

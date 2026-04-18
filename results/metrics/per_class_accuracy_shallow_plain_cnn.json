@@ -1,0 +1,62 @@
+[
+  {
+    "class": "airplane",
+    "correct": 854,
+    "total": 1000,
+    "accuracy": 0.854
+  },
+  {
+    "class": "automobile",
+    "correct": 941,
+    "total": 1000,
+    "accuracy": 0.941
+  },
+  {
+    "class": "bird",
+    "correct": 739,
+    "total": 1000,
+    "accuracy": 0.739
+  },
+  {
+    "class": "cat",
+    "correct": 631,
+    "total": 1000,
+    "accuracy": 0.631
+  },
+  {
+    "class": "deer",
+    "correct": 805,
+    "total": 1000,
+    "accuracy": 0.805
+  },
+  {
+    "class": "dog",
+    "correct": 763,
+    "total": 1000,
+    "accuracy": 0.763
+  },
+  {
+    "class": "frog",
+    "correct": 901,
+    "total": 1000,
+    "accuracy": 0.901
+  },
+  {
+    "class": "horse",
+    "correct": 863,
+    "total": 1000,
+    "accuracy": 0.863
+  },
+  {
+    "class": "ship",
+    "correct": 915,
+    "total": 1000,
+    "accuracy": 0.915
+  },
+  {
+    "class": "truck",
+    "correct": 906,
+    "total": 1000,
+    "accuracy": 0.906
+  }
+]

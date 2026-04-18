@@ -1,0 +1,4 @@
+model,model_key,model_type,approx_conv_depth,uses_shortcuts,blocks_per_stage,widths,parameter_count
+Shallow Plain CNN,shallow_plain_cnn,shallow_plain_cnn,6,False,-,"64,128,256",3249098
+Deep Plain CNN,deep_plain_cnn,deep_plain_cnn,17,False,"(2, 2, 2, 2)","(64, 128, 256, 256)",5097290
+ResNet-style CNN,residual_cnn,resnet_style,17,True,"(2, 2, 2, 2)","(64, 128, 256, 256)",5205066
